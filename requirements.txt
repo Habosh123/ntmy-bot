@@ -1,2 +1,1 @@
 aiogram==3.0.0b7
-$env:BOT_TOKEN="8239648755:AAFfhAo5iN3O3t30TliB0GISLBRFI-XnNYgather"
